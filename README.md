@@ -23,7 +23,7 @@ A modern web-based Augmented Reality (AR) restaurant menu that allows users to p
 1. Clone or Download the Project
 
 ```bash
-git clone [https://github.com/your-username/future-eats-ar-menu.git](https://github.com/taimahamadneh-coretech/AR-Model-Viewer)
+git clone https://github.com/TaimaHamadneh/AR-Model-Viewer-main
 ```
 
 3. Serve the Project Locally
